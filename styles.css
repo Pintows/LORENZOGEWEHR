@@ -1,4 +1,4 @@
 @import url(''data:text/css,'');
 
-/* Prioriza os rostos, que costumam estar no topo das fotos. */
+/* Prioriza os rostos no enquadramento das fotos. */
 .hero-image,.moment img,.photo img,.video-grid video{object-position:center top!important}
