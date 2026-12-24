@@ -17,6 +17,19 @@
     </nav>
     <a class="top-cta" href="#contato">Contato <span aria-hidden="true">↗</span></a>
   </header>
+  <button class="announcement-banner" id="announcement-open" type="button" aria-haspopup="dialog">
+    <span class="announcement-tag">NOVIDADE</span>
+    <span>Lorenzo na New Cup de Verão 2027</span>
+    <span class="announcement-link">Saiba mais ↗</span>
+  </button>
+  <dialog class="announcement-dialog" id="newcup-announcement" aria-labelledby="announcement-title">
+    <button class="announcement-close" type="button" aria-label="Fechar novidade">×</button>
+    <p class="kicker"><span></span> UMA NOVIDADE NA JORNADA</p>
+    <h2 id="announcement-title">Lorenzo na<br><em>New Cup 2027.</em></h2>
+    <p>Lorenzo vai participar da New Cup — Edição de Verão, de 8 a 13 de janeiro de 2027, em Chopinzinho, Paraná.</p>
+    <p>O nível nacional será forte, e a convocação do Lorenzo era muito desejada pelo time para uma competição desse porte.</p>
+    <a class="announcement-cta" href="https://www.instagram.com/newcuptorneiosfuteboldebase/" target="_blank" rel="noopener noreferrer">Conheça o torneio no Instagram ↗</a>
+  </dialog>
   <main id="conteudo">
     <section class="hero" id="inicio">
       <img class="hero-image" src="assets/photos/2026-premiacao-marco.jpg" alt="Lorenzo em retrato com a medalha da premiação de março de 2026">
@@ -136,6 +149,24 @@
     </section>
   </main>
   <footer><a class="wordmark" href="#inicio"><span class="mark">LG</span><span>LORENZO<br><small>GEWEHR</small></span></a><span>Futebol, família e trajetória.</span><a href="#inicio">Voltar ao início ↑</a></footer>
+  <script>
+    (() => {
+      const dialog = document.getElementById("newcup-announcement");
+      const openButton = document.getElementById("announcement-open");
+      const closeButton = dialog.querySelector(".announcement-close");
+      const dismissedKey = "newcup-announcement-dismissed";
+      const open = () => {
+        if (!dialog.open) dialog.showModal();
+      };
+      openButton.addEventListener("click", open);
+      closeButton.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("close", () => sessionStorage.setItem(dismissedKey, "1"));
+      if (!sessionStorage.getItem(dismissedKey)) open();
+    })();
+  </script>
 </body>
 </html>
 
