@@ -85,3 +85,33 @@ footer .wordmark{color:var(--paper)}
 footer>a:last-child{color:var(--lime)}
 @media(max-width:800px){.topbar{padding:0 5vw}.topbar nav{gap:18px}.hero{height:720px;min-height:0;padding:70px 7vw;align-items:flex-start}.hero-image{right:7vw;top:42px;width:42%;height:390px;opacity:.68;border-radius:8px 8px 90px 8px}.hero-shade{background:linear-gradient(90deg,#09110e 0%,#09110e 30%,#09110eaa 62%,transparent 100%),linear-gradient(0deg,#09110e 0%,transparent 55%)}.hero-content{width:70%;padding-top:55px}.hero-note{left:7vw}.numbers{padding:22px 6vw}.numbers>div{padding:0 13px;gap:10px}.numbers strong{font-size:38px}.section{padding:75px 6vw}.section-head{display:block}.section-intro{margin-top:22px}.timeline-list:before{left:82px}.moment{grid-template-columns:65px minmax(0,1fr);gap:30px;padding-bottom:52px}.moment:before{left:78px}.moment-date b{font-size:25px}.moment img{grid-column:2;max-height:300px}.moment-body{padding-left:0}.photo-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}.video-grid{grid-template-columns:1fr}.contact{padding:60px 6vw;grid-template-columns:1fr}.contact .kicker,.contact h2,.contact-placeholder{grid-column:1;grid-row:auto}.contact>p{margin-top:4px}footer{padding:24px 6vw;gap:14px;flex-wrap:wrap}}
 @media(max-width:500px){.topbar{height:68px}.topbar nav{gap:13px;font-size:10px}.topbar nav a:last-child{display:none}.top-cta{font-size:9px}.hero{height:660px;padding:58px 6vw}.hero-image{right:5vw;top:48px;width:56%;height:340px;opacity:.62}.hero-shade{background:linear-gradient(90deg,#09110e 0%,#09110e 15%,#09110e99 60%,transparent 100%),linear-gradient(0deg,#09110e 0%,transparent 52%)}.hero-content{width:88%;padding-top:170px}h1{font-size:94px}.hero-copy{max-width:300px;font-size:13px}.hero-note{left:6vw;right:6vw;justify-content:space-between}.numbers{grid-template-columns:1fr;gap:13px}.numbers>div{border-right:0;border-bottom:1px solid var(--line);padding:0 0 13px}.numbers>div:last-child{border:0;padding-bottom:0}.moment{grid-template-columns:54px minmax(0,1fr);gap:25px}.timeline-list:before{left:66px}.moment:before{left:62px}.moment-date b{font-size:22px}.moment-body h3{font-size:26px}.photo-grid{grid-auto-rows:135px;gap:8px}.photo-large{grid-column:span 2;grid-row:span 2}footer{justify-content:center;text-align:center}footer .wordmark{width:100%;justify-content:center}}
+
+
+/* Campanha de apoio à New Cup 2027 */
+.contact.support{grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);align-items:start;gap:48px 7vw;padding-top:92px;padding-bottom:92px}
+.contact.support .support-intro{grid-column:1;grid-row:1}
+.contact.support .support-intro .kicker,.contact.support .support-intro h2{grid-column:auto;grid-row:auto}
+.contact.support .support-intro h2{font-size:clamp(48px,6.2vw,78px);line-height:.88;margin:0 0 22px}
+.contact.support .support-intro>p:last-child{max-width:490px;font-size:14px;line-height:1.85;color:#424c42;margin:0}
+.support-action{grid-column:2;grid-row:1;background:#111a14;color:#f2f1e9;padding:30px;border-radius:3px;box-shadow:0 18px 42px #111a141c}
+.support-label{font-size:9px;letter-spacing:1.7px;font-weight:800;color:#536e26;margin:0 0 14px}
+.support-action .support-label{color:#c6ec4d}
+.support-goal{display:block;font:800 clamp(54px,6vw,76px)/.9 "Barlow Condensed","Arial Narrow",Impact,sans-serif;color:#c6ec4d;margin:0 0 16px}
+.support-action>p:not(.support-label){max-width:360px;color:#d1d8cf;font-size:12px;line-height:1.8}
+.support-button{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#c6ec4d;color:#111a14;text-decoration:none;padding:16px 18px;margin:22px 0 10px;font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+.support-button:hover{background:#d8f77c}
+.support-action>small{display:block;color:#a9b4a8;font-size:9px;line-height:1.5}
+.support-prizes{grid-column:1;grid-row:2}
+.prize-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.prize-list article{background:#e9eddf;border:1px solid #cbd4bd;padding:18px}
+.prize-list article>span{color:#58644e;font-size:9px;letter-spacing:1px;text-transform:uppercase}
+.prize-list h3{font:700 24px/1.05 "Barlow Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;margin:12px 0 7px}
+.prize-list p{font-size:11px;color:#58644e;margin:0;line-height:1.6}
+.support-sponsor{grid-column:2;grid-row:2;padding:4px 0}
+.support-sponsor h3{font:700 27px/1.05 "Barlow Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;margin:0 0 10px}
+.support-sponsor>p:not(.support-label){max-width:390px;font-size:12px;line-height:1.8;color:#424c42}
+.support-sponsor>a{display:inline-block;margin-top:8px;color:#26391a;font-size:10px;font-weight:800;letter-spacing:.4px;text-decoration-thickness:1px;text-underline-offset:4px}
+.support-rules{grid-column:1 / -1;border-top:1px solid #a9b49b;padding-top:20px;max-width:850px}
+.support-rules>p:last-child{font-size:11px;line-height:1.8;color:#424c42;margin:0}
+@media(max-width:800px){.contact.support{grid-template-columns:1fr;gap:32px;padding-top:64px;padding-bottom:64px}.contact.support .support-intro,.support-action,.support-prizes,.support-sponsor,.support-rules{grid-column:1;grid-row:auto}.support-action{padding:24px}.support-goal{font-size:62px}.support-rules{max-width:none}}
+@media(max-width:500px){.contact.support .support-intro h2{font-size:48px}.prize-list{grid-template-columns:1fr}.support-action{padding:21px}.support-button{font-size:10px}}
