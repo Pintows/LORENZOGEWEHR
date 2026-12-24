@@ -133,3 +133,7 @@ footer>a:last-child{color:var(--lime)}
 .announcement-cta{display:inline-block;margin-top:16px;padding:14px 17px;background:#c6ec4d;color:#111a14;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
 .announcement-cta:hover{background:#d8f77c}
 @media(max-width:600px){.announcement-banner{justify-content:space-between;gap:8px;padding:12px 6vw;font-size:10px}.announcement-tag{font-size:8px}.announcement-link{font-size:8px}.announcement-dialog{padding:44px 24px 28px}.announcement-dialog h2{font-size:48px}}
+
+.announcement-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+.announcement-secondary{display:inline-block;margin-top:16px;color:#c6ec4d;font-size:10px;font-weight:800;letter-spacing:.5px;text-decoration-thickness:1px;text-underline-offset:4px;text-transform:uppercase}
+.announcement-secondary:hover{color:#d8f77c}
