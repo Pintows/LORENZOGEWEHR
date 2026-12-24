@@ -117,7 +117,7 @@ footer>a:last-child{color:var(--lime)}
 @media(max-width:500px){.contact.support .support-intro h2{font-size:48px}.prize-list{grid-template-columns:1fr}.support-action{padding:21px}.support-button{font-size:10px}}
 
 /* Anúncio de convocação para a New Cup */
-.announcement-banner{width:100%;display:flex;align-items:center;justify-content:center;gap:18px;padding:13px 6vw;border:0;background:#c6ec4d;color:#111a14;cursor:pointer;text-align:left;font:700 11px/1.35 inherit;letter-spacing:.35px}
+.announcement-banner{width:100%;display:flex;align-items:center;justify-content:center;gap:18px;padding:13px 6vw;border:0;background:#c6ec4d;color:#111a14;cursor:pointer;text-align:left;font-family:inherit;font-size:11px;font-weight:700;line-height:1.35;letter-spacing:.35px}
 .announcement-banner:hover{background:#d8f77c}
 .announcement-tag{font-size:9px;font-weight:900;letter-spacing:1.5px}
 .announcement-link{font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.6px}
