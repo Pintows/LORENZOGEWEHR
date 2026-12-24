@@ -115,3 +115,21 @@ footer>a:last-child{color:var(--lime)}
 .support-rules>p:last-child{font-size:11px;line-height:1.8;color:#424c42;margin:0}
 @media(max-width:800px){.contact.support{grid-template-columns:1fr;gap:32px;padding-top:64px;padding-bottom:64px}.contact.support .support-intro,.support-action,.support-prizes,.support-sponsor,.support-rules{grid-column:1;grid-row:auto}.support-action{padding:24px}.support-goal{font-size:62px}.support-rules{max-width:none}}
 @media(max-width:500px){.contact.support .support-intro h2{font-size:48px}.prize-list{grid-template-columns:1fr}.support-action{padding:21px}.support-button{font-size:10px}}
+
+/* Anúncio de convocação para a New Cup */
+.announcement-banner{width:100%;display:flex;align-items:center;justify-content:center;gap:18px;padding:13px 6vw;border:0;background:#c6ec4d;color:#111a14;cursor:pointer;text-align:left;font:700 11px/1.35 inherit;letter-spacing:.35px}
+.announcement-banner:hover{background:#d8f77c}
+.announcement-tag{font-size:9px;font-weight:900;letter-spacing:1.5px}
+.announcement-link{font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+.announcement-dialog{position:fixed;inset:0;margin:auto;width:min(620px,calc(100% - 34px));max-height:calc(100% - 34px);overflow:auto;padding:48px clamp(24px,6vw,58px);border:1px solid #ffffff25;border-radius:4px;background:#101a14;color:#f2f1e9;box-shadow:0 24px 100px #0009}
+.announcement-dialog[open]{display:block}
+.announcement-dialog::backdrop{background:#050a08d9;backdrop-filter:blur(5px)}
+.announcement-close{position:absolute;top:12px;right:14px;width:38px;height:38px;border:1px solid #ffffff36;border-radius:50%;background:transparent;color:#f2f1e9;cursor:pointer;font:300 26px/1 Arial,sans-serif}
+.announcement-close:hover{background:#ffffff18}
+.announcement-dialog .kicker{margin:0 0 20px;color:#c6ec4d}
+.announcement-dialog h2{font:800 clamp(44px,8vw,70px)/.88 "Barlow Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;margin:0 0 24px}
+.announcement-dialog h2 em{color:#ef5547;font-style:normal}
+.announcement-dialog>p:not(.kicker){max-width:485px;color:#d3d9d1;font-size:13px;line-height:1.8;margin:0 0 14px}
+.announcement-cta{display:inline-block;margin-top:16px;padding:14px 17px;background:#c6ec4d;color:#111a14;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.announcement-cta:hover{background:#d8f77c}
+@media(max-width:600px){.announcement-banner{justify-content:space-between;gap:8px;padding:12px 6vw;font-size:10px}.announcement-tag{font-size:8px}.announcement-link{font-size:8px}.announcement-dialog{padding:44px 24px 28px}.announcement-dialog h2{font-size:48px}}
