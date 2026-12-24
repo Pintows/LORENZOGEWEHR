@@ -1,0 +1,14 @@
+[
+  {"date":"2023","title":"Três títulos em 2023","summary":"Marco citado na página anterior. Confirmar nomes dos campeonatos e datas.","evidence":"site antigo e imagem composta da pasta","status":"confirmar detalhes","image":"assets/photos/2023-conquistas.jpg"},
+  {"date":"2024","title":"Primeiro semestre de evolução","summary":"A página anterior cita 3º lugar na Copa Pequenos Gigantes, destaque na Copa Amizade e vice da Amee Cup.","evidence":"site antigo","status":"confirmar seleção de fotos","image":"assets/photos/2024-time.jpg"},
+  {"date":"2025-02","title":"Torneio de Verão","summary":"Página anterior registra vice-campeonato e cinco gols de Lorenzo.","evidence":"site antigo","status":"confirmar categoria, clube e resultado atual","image":"assets/photos/2025-torneio-verao.jpg"},
+  {"date":"2025-02-02","title":"AMEE Cup Praiano, Imbé","summary":"Participação do Projeto Fabrício em jogos na areia.","evidence":"site antigo e EXIF das fotos","status":"confirmado","image":"assets/photos/2025-praiano-amee.jpg"},
+  {"date":"2025-02-22","title":"Copa Xangri-Lá","summary":"Partidas de futebol registradas em fotos com a marca do evento.","evidence":"EXIF das fotos e marca impressa","status":"confirmar grafia oficial","image":"assets/photos/2025-copa-xangri-la-01.jpg"},
+  {"date":"2025-05-24","title":"Equipe em torneio","summary":"Fotos de jogo, time e premiação.","evidence":"EXIF das fotos","status":"evento a confirmar","image":"assets/photos/2025-evento-maio.jpg"},
+  {"date":"2025-09-14","title":"Conquista coletiva","summary":"Equipe reunida com medalhas.","evidence":"EXIF e conteúdo visual","status":"evento a confirmar","image":"assets/photos/2025-time-setembro.jpg"},
+  {"date":"2025-11-16","title":"Futsal em equipe","summary":"Fotos em quadra com a equipe e medalhas.","evidence":"EXIF e conteúdo visual","status":"evento a confirmar","image":"assets/photos/2025-futsal-novembro.jpg"},
+  {"date":"2025-12-07","title":"Jogo em quadra","summary":"Dois vídeos e fotos de equipe do mesmo dia.","evidence":"EXIF e nome dos arquivos","status":"evento a confirmar","image":"assets/photos/2025-encerramento.jpg"},
+  {"date":"2026-03-22","title":"Partida e premiação","summary":"Fotos de jogo, equipe e troféu.","evidence":"EXIF e conteúdo visual","status":"evento a confirmar","image":"assets/photos/2026-premiacao-marco.jpg"},
+  {"date":"2026-10-11","title":"Equipe em campo","summary":"Foto de equipe e vídeo do mesmo dia.","evidence":"EXIF e nome dos arquivos","status":"evento a confirmar","image":"assets/photos/2026-time-outubro.jpg"}
+]
+
